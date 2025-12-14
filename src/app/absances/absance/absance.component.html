@@ -1,0 +1,24 @@
+<div class="container">
+  <div *ngFor="let matiere of matieres" class="carte">
+    <h3>{{ matiere.nom }}</h3>
+
+    <div class="absences-group">
+      <button class="btn-absences" [ngClass]="getColorClass(matiere.tpAbsences)">
+        TP: {{ matiere.tpAbsences }}
+      </button>
+      <button class="btn-absences" [ngClass]="getColorClass(matiere.miniProjetAbsences)">
+        Mini Projet: {{ matiere.miniProjetAbsences }}
+      </button>
+      <button class="btn-absences" [ngClass]="getColorClass(matiere.coursAbsences)">
+        Cours: {{ matiere.coursAbsences }}
+      </button>
+    </div>
+
+    <div class="actions">
+      <button routerLink="/reclamation">Ajouter Réclamation</button>
+    </div>
+
+    <!-- détail sous la carte -->
+    
+  </div>
+</div>

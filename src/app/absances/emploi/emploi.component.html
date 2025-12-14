@@ -1,0 +1,26 @@
+<div class="emploi-container">
+  <h2>Emploi du Temps</h2>
+
+  <table class="emploi-table">
+    <thead>
+      <tr>
+        <th>Heure / Jour</th>
+        <th>Lundi</th>
+        <th>Mardi</th>
+        <th>Mercredi</th>
+        <th>Jeudi</th>
+        <th>Vendredi</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let ligne of emploiDuTemps">
+        <td>{{ ligne.heure }}</td>
+        <td>{{ ligne.lundi }}</td>
+        <td>{{ ligne.mardi }}</td>
+        <td>{{ ligne.mercredi }}</td>
+        <td>{{ ligne.jeudi }}</td>
+        <td>{{ ligne.vendredi }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

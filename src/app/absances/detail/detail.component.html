@@ -1,0 +1,39 @@
+<div class="detail-container">
+  <div *ngFor="let matiere of details" class="carte">
+
+    <h2>Détails de {{ matiere.nom }}</h2>
+
+    <div class="info-card">
+      <div class="info-block">
+        <label>Absences TP :</label>
+        <span>{{ matiere.tpAbsences }}</span>
+      </div>
+
+      <div class="info-block">
+        <label>Absences Mini Projet :</label>
+        <span>{{ matiere.miniProjetAbsences }}</span>
+      </div>
+
+      <div class="info-block">
+        <label>Absences Cours :</label>
+        <span>{{ matiere.coursAbsences }}</span>
+      </div>
+      <div class="info-block">
+        <label>Date d'abscence de TP :</label>
+        <span>{{ matiere.dateabsanceTP }}</span>
+      </div>
+      <div class="info-block">
+        <label>Date d'abscence de Mini-projet :</label>
+        <span>{{ matiere.dateabsanceMiniprojet }}</span>
+      </div>
+      <div class="info-block">
+        <label>Date d'abscence de Cours :</label>
+        <span>{{ matiere.dateabsancecours }}</span>
+      </div>
+    </div>
+
+    <div class="actions">
+    </div>
+
+  </div>
+</div>

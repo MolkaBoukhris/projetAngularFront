@@ -1,0 +1,265 @@
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 48px 60px;
+  justify-content: center;
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f7f9fc;
+}
+
+.carte {
+  width: 220px;
+  padding: 22px 24px;
+  border-radius: 20px;
+  background-color: #ffffff;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.06);
+  color: #222222;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.carte:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+}
+
+.carte h3 {
+  margin-bottom: 20px;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #1b1b1b;
+  letter-spacing: 0.03em;
+}
+
+.absences-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 28px;
+  align-items: center;
+}
+
+.btn-absences {
+  width: 140px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 14px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: white;
+  cursor: default;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.25s ease;
+  user-select: none;
+}
+
+.btn-absences:hover {
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+}
+
+/* Couleurs nettes et modernes */
+.rouge {
+  background-color: #d64545; /* rouge chaud */
+  box-shadow: 0 4px 12px rgba(214, 69, 69, 0.5);
+}
+
+.orange {
+  background-color: #d18e32; /* orange doré */
+  color: #3a2e00;
+  box-shadow: 0 4px 12px rgba(209, 142, 50, 0.5);
+}
+
+.vert {
+  background-color: #3f8256; /* vert forêt */
+  box-shadow: 0 4px 12px rgba(63, 130, 86, 0.5);
+}
+
+.neutre {
+  background-color: #6f7a91; /* gris bleuté */
+  box-shadow: 0 4px 12px rgba(111, 122, 145, 0.5);
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+.actions button {
+  flex: 1;
+  padding: 10px 0;
+  border-radius: 18px;
+  border: none;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  color: white;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+  letter-spacing: 0.05em;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+  user-select: none;
+}
+
+/* Bouton Ajouter Réclamation */
+.actions button:first-of-type {
+  background-color: #3a5fc8; /* bleu élégant */
+  box-shadow: 0 6px 18px rgba(58, 95, 200, 0.7);
+}
+
+.actions button:first-of-type:hover {
+  background-color: #2a48a8;
+  box-shadow: 0 8px 22px rgba(42, 72, 168, 0.85);
+  transform: translateY(-4px);
+  color: #dde5fb;
+}
+
+/* Bouton Détail */
+.actions button:last-of-type {
+  background-color: #566375; /* gris bleuté foncé */
+  box-shadow: 0 5px 16px rgba(86, 99, 117, 0.4);
+}
+
+.actions button:last-of-type:hover {
+  background-color: #3f4c5d;
+  box-shadow: 0 7px 20px rgba(63, 76, 93, 0.55);
+  transform: translateY(-4px);
+  color: #e1e7f0;
+}
+.absences-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px; /* petit espace entre les boutons */
+  width: 100%;
+}
+
+.btn-absences {
+  width: 100%; /* prend toute la largeur de la carte */
+  padding: 8px 0;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: default;
+  user-select: none;
+  text-align: center;
+  color: white;
+  border: none;
+}
+
+/* Couleurs pastel nettes */
+.rouge {
+  background-color: #ff6f91;
+}
+
+.orange {
+  background-color: #ffb870;
+  color: #3b2e00;
+}
+
+.vert {
+  background-color: #76c893;
+}
+
+.neutre {
+  background-color: #a3cef1;
+  color: #394250;
+}
+
+/* Effet au survol */
+.btn-absences:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+  transition: 0.2s;
+}
+.absences-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.btn-absences {
+  width: 100%;
+  padding: 8px 0;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: default;
+  user-select: none;
+  text-align: center;
+  color: white;
+  border: none;
+}
+
+/* Couleurs franches */
+.rouge {
+  background-color: #e53935; /* rouge net */
+}
+
+.orange {
+  background-color: #fb8c00; /* orange vif */
+}
+
+.vert {
+  background-color: #43a047; /* vert franc */
+}
+
+.neutre {
+  background-color: #1e88e5; /* bleu net */
+}
+
+/* Effet hover léger */
+.btn-absences:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+  transition: 0.2s;
+}
+/* En-tête fixe */
+.top-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #1565c0;
+  padding: 15px 0;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+}
+
+.top-nav nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.top-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.top-nav a:hover {
+  color: #ffeb3b;
+}
+
+/* Pour ne pas que le contenu soit caché derrière le header */
+.content {
+  margin-top: 80px; /* hauteur approximative du header */
+  padding: 20px;
+}
+
+/* Exemple simple pour cartes de matières */
+.carte {
+  background: #f5f7fa;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+

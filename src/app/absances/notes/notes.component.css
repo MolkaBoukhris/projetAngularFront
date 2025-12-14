@@ -1,0 +1,45 @@
+.notes-container {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 20px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f0f4f8;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+h2 {
+  color: #1565c0;
+  margin-bottom: 25px;
+}
+
+.notes-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.notes-table th, .notes-table td {
+  padding: 12px 15px;
+  text-align: center;
+}
+
+.notes-table th {
+  background-color: #1565c0;
+  color: white;
+  font-weight: bold;
+}
+
+.notes-table tr:nth-child(even) {
+  background-color: #f2f6fb;
+}
+
+.notes-table tr:hover {
+  background-color: #dbe7f7;
+  transform: scale(1.01);
+  transition: all 0.2s ease;
+}

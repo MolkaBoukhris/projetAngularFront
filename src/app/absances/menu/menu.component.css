@@ -1,0 +1,73 @@
+/* --- NAVBAR FIXE --- */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 65px;
+  display: flex;
+  justify-content: center;   /* liens centrés */
+  align-items: center;
+  background: linear-gradient(90deg, #1e5b97, #2196f3);
+  padding: 0 40px;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 2px 8px rgba(45, 64, 131, 0.2);
+  z-index: 1000;
+}
+
+/* --- LISTE DES LIENS --- */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 70px; /* espace entre les liens */
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  display: inline;
+}
+
+/* --- LIENS --- */
+.nav-links a {
+  position: relative;
+  text-decoration: none;
+  color: white;
+  font-size: 17px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  padding: 5px 0;
+}
+
+/* --- Effet soulignement animé --- */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0%;
+  height: 2px;
+  background-color: #461ecb; /* bleu foncé pour le hover */
+  transition: width 0.3s ease;
+}
+
+/* --- SURVOL --- */
+.nav-links a:hover {
+  color: #412491; /* bleu foncé */
+}
+
+.nav-links a:hover::after {
+  width: 100%; /* soulignement glisse */
+}
+
+/* --- ACTIF (lien sélectionné) --- */
+.active {
+  font-weight: bold;
+}
+
+/* --- Décaler le contenu sous la navbar --- */
+body, .main-content {
+  margin: 0;
+  padding-top: 75px;
+}

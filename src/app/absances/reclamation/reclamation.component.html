@@ -1,0 +1,45 @@
+<div class="detail-container">
+  <h2>➕ Ajouter une Réclamation</h2>
+
+  <div class="info-card">
+    <div class="info-block">
+      <label>Date :</label>
+      <input type="date" #dateInput required>
+    </div>
+
+    <div class="info-block">
+      <label>Type :</label>
+      <select #typeInput required>
+        <option value="cours">Cours</option>
+        <option value="tp">TP</option>
+        <option value="mini-projet">Mini Projet</option>
+      </select>
+    </div>
+
+    <div class="info-block">
+      <label>Fichier justificatif :</label>
+      <input type="file" (change)="onFileSelected($event)">
+    </div>
+
+    <div class="info-block">
+      <label>Description :</label>
+      <textarea #descInput placeholder="Entrez une description..."></textarea>
+    </div>
+  </div>
+
+  <div class="actions">
+    <button class="btn" 
+      (click)="envoyerReclamation(dateInput.value, typeInput.value, descInput.value)">
+      ✔ Envoyer
+    </button>
+    <button routerLink="/absance" class="btn-retour">⬅ Retour</button>
+  </div>
+  <div *ngIf="messageSucces" class="message">
+  {{ messageSucces }}
+</div>
+  
+</div>
+
+
+
+

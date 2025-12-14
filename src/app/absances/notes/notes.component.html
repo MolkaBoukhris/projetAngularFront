@@ -1,0 +1,24 @@
+<div class="notes-container">
+  <h2>Les Notes</h2>
+
+  <table class="notes-table">
+    <thead>
+      <tr>
+        <th>Matière</th>
+        <th>Cours</th>
+        <th>TP</th>
+        <th>Mini-Projet</th>
+        <th>Moyenne</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let note of notes">
+        <td>{{ note.matiere }}</td>
+        <td>{{ note.cours }}</td>
+        <td>{{ note.tp }}</td>
+        <td>{{ note.miniProjet }}</td>
+        <td>{{ note.moyenne }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

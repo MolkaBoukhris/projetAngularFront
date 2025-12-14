@@ -1,0 +1,42 @@
+.emploi-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  text-align: center;
+  background: #f0f4f8;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+h2 {
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #1565c0;
+  font-weight: bold;
+}
+
+.emploi-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.emploi-table th, .emploi-table td {
+  border: 1px solid #ddd;
+  padding: 12px 8px;
+  text-align: center;
+}
+
+.emploi-table th {
+  background-color: #1565c0;
+  color: white;
+  font-weight: bold;
+}
+
+.emploi-table tr:nth-child(even) {
+  background-color: #f5f7fa;
+}
+
+.emploi-table tr:hover {
+  background-color: #e3f2fd;
+}
